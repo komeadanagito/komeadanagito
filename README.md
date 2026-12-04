@@ -1,7 +1,5 @@
 <div align="center">
-  <a href="https://queryone.casa" target="_blank">
-    <img src="./assets/banner.svg" alt="QueryOne Profile · komeadanagito" width="100%" />
-  </a>
+  <img src="./assets/profile-banner.svg" alt="QueryOne Profile · komeadanagito" width="100%" />
 </div>
 
 <br/>
