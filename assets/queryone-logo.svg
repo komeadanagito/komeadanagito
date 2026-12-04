@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="232" height="52" viewBox="0 0 232 52" fill="none" role="img" aria-labelledby="title">
+  <title id="title">QueryOne api</title>
+  <rect fill="#141923" x="6" y="5" width="42" height="42" rx="11"/>
+  <circle fill="#2f5bea" cx="40" cy="13" r="3"/>
+  <text fill="#ffffff" x="26" y="34" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="27" font-style="italic" font-weight="700">Q</text>
+  <text x="60" y="35" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-weight="700">
+    <tspan fill="#14161a" font-size="28" letter-spacing="-1.2">QueryOne</tspan><tspan fill="#2f5bea" dx="6" font-size="16" letter-spacing="-0.5">api</tspan>
+  </text>
+</svg>
