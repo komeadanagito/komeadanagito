@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./assets/profile-v2.svg" alt="QueryOne profile · komeadanagito" width="100%" />
+  <img src="./assets/profile-v3.svg" alt="QueryOne profile · komeadanagito" width="100%" />
 </div>
 
 <br/>
