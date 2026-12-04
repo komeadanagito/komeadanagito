@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 196" width="1120" height="196" fill="none" role="img" aria-label="QueryOne Profile · komeadanagito">
+  <defs>
+    <linearGradient id="card-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#F8FAFC"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Pure light rounded card matching QueryOne Docs -->
+  <rect x="1" y="1" width="1118" height="194" rx="18" fill="url(#card-bg)" stroke="#E2E8F0" stroke-width="1.2"/>
+
+  <!-- Top-left: QueryOne Docs style logo wrapped in a crisp rounded container -->
+  <g transform="translate(44, 34)">
+    <rect x="0" y="0" width="206" height="38" rx="10" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+    <rect x="10" y="7" width="24" height="24" rx="6" fill="#0F172A"/>
+    <text x="22" y="24" text-anchor="middle" fill="#FFFFFF" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="800">Q</text>
+    <text x="44" y="25" font-family="Georgia, 'Times New Roman', serif" font-size="18.5" font-weight="700" font-style="italic" fill="#0F172A">
+      <tspan>QueryOne</tspan><tspan dx="7" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="600" font-style="normal" fill="#64748B">Profile</tspan>
+    </text>
+  </g>
+
+  <!-- Top-right: subtle handle pill -->
+  <g transform="translate(920, 38)">
+    <rect x="0" y="0" width="156" height="30" rx="15" fill="#F1F5F9"/>
+    <circle cx="16" cy="15" r="3" fill="#2563EB"/>
+    <text x="27" y="19.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="500" fill="#475569">@komeadanagito</text>
+  </g>
+
+  <!-- Main Profile Title (single <text> + <tspan> for zero misalignment) -->
+  <text x="44" y="122" font-family="system-ui, -apple-system, 'PingFang SC', 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="34" font-weight="700" letter-spacing="-0.6">
+    <tspan fill="#0F172A">komeadanagito</tspan><tspan fill="#64748B" font-weight="400" font-size="26"> · 路人睦</tspan>
+  </text>
+
+  <!-- Clean Subtitle -->
+  <text x="46" y="156" font-family="system-ui, -apple-system, 'PingFang SC', 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="14.5" fill="#64748B">
+    探索 AI 应用、轻量工具与交互体验  ·  Building quiet, useful software.
+  </text>
+</svg>

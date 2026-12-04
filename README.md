@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./assets/profile-banner.svg" alt="QueryOne Profile · komeadanagito" width="100%" />
+  <img src="./assets/profile-header.svg" alt="QueryOne Profile · komeadanagito" width="100%" />
 </div>
 
 <br/>
@@ -22,9 +22,9 @@
 ## Tech Stack
 
 <p>
-  <img src="https://img.shields.io/badge/TypeScript-14161a?style=flat-square&logo=typescript&logoColor=ffffff" alt="TypeScript"/>
-  <img src="https://img.shields.io/badge/Python-14161a?style=flat-square&logo=python&logoColor=ffffff" alt="Python"/>
-  <img src="https://img.shields.io/badge/Rust-14161a?style=flat-square&logo=rust&logoColor=ffffff" alt="Rust"/>
-  <img src="https://img.shields.io/badge/GDScript-14161a?style=flat-square&logo=godotengine&logoColor=ffffff" alt="GDScript"/>
-  <a href="https://queryone.casa" target="_blank"><img src="https://img.shields.io/badge/QueryOne_api-2f5bea?style=flat-square&logoColor=ffffff" alt="QueryOne api"/></a>
+  <img src="https://img.shields.io/badge/TypeScript-0F172A?style=flat-square&logo=typescript&logoColor=ffffff" alt="TypeScript"/>
+  <img src="https://img.shields.io/badge/Python-0F172A?style=flat-square&logo=python&logoColor=ffffff" alt="Python"/>
+  <img src="https://img.shields.io/badge/Rust-0F172A?style=flat-square&logo=rust&logoColor=ffffff" alt="Rust"/>
+  <img src="https://img.shields.io/badge/GDScript-0F172A?style=flat-square&logo=godotengine&logoColor=ffffff" alt="GDScript"/>
+  <a href="https://queryone.casa" target="_blank"><img src="https://img.shields.io/badge/QueryOne_api-2563EB?style=flat-square&logoColor=ffffff" alt="QueryOne api"/></a>
 </p>
